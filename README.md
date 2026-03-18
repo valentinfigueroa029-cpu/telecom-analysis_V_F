@@ -163,7 +163,7 @@ A través de segmentación y análisis de comportamiento, se identificaron oport
 
 ## 👨‍💻 Autor
 
-Proyecto realizado por: **[Tu Nombre]**
+Proyecto realizado por: **VALENTIN EMANUEL FIGUEROA ALBAVERA**
 Data Analyst en formación | Python | SQL | Análisis de datos
 
 ---
